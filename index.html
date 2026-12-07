@@ -144,12 +144,12 @@ tbody tr:last-child td { border-bottom: none; }
 <div class="page">
   <aside class="rail">
     <nav class="section-links" aria-label="报告目录"><a href="#1-概览">概览</a><a href="#2-画面对照">画面对照</a><a href="#3-三方代码评审">三方代码评审</a><a href="#4-原基准评分">原基准评分</a><a href="#5-性能遥测">性能遥测</a></nav>
-    <a class="source" href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/FINAL_REPORT.md">Markdown 原文</a>
+    <a class="source" href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/FINAL_REPORT.md">Markdown 原文</a>
   </aside>
   <main id="report">
     <section class="report-section" aria-labelledby="1-概览"><h2 id="1-概览">1. 概览</h2>
 <p>三方代码评审按基准任务等权汇总，Qwen4 为 <strong>84.75 / 100</strong>，Flash Next 为 <strong>86.20 / 100</strong>。Flash Next 高 <strong>1.46</strong> 分。</p>
-<p>画面对照收录 9 个可视交付的 48 组并排画面，每组附两张原图。</p>
+<p>画面对照收录 9 个可视交付的 53 组并排画面，每组附两张原图。</p>
 <p>原基准中 Qwen4 得 <strong>750 / 900</strong>，Flash Next 得 <strong>734 / 900</strong>。两边各赢 4 项，数学并列。Qwen4 在复杂网站、2D 动画、Three.js 场景和 Blender 室内设计上得分更高。Flash Next 在四语言算法、工具 SPA、Three.js 游戏和 Unity 游戏上领先。</p>
 <p>Qwen4 的 9 项净用时为 <strong>2 小时 45 分 08 秒</strong>，Flash Next 为 <strong>4 小时 24 分 49 秒</strong>。Qwen4 总用时少 <strong>37.6%</strong>，按输出 token 加权的生成速度为 <strong>124.18 对 68.51 tok/s</strong>。Flash Next 的算法、复杂网站和 3D 场景达到墙钟限时，均按落盘产物评分。两边的数学题都触及 32,768 token 的输出上限，<code>pi</code> 留下空答卷，因此各得 0 分。这一项无法区分两边的数学解题正确率。</p>
 <div class="table-frame"><table>
@@ -198,9 +198,9 @@ tbody tr:last-child td { border-bottom: none; }
 </tr>
 </tbody>
 </table>
-</div><p>磁盘体积和上下文来自本地规格。主机内存峰值使用 Active + Wired + Compressed 口径。Metal 峰值取全批任务期间的最大值，包含运行中增长的缓存和分配。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/specs/model-specs.md">模型规格</a></p>
+</div><p>磁盘体积和上下文来自本地规格。主机内存峰值使用 Active + Wired + Compressed 口径。Metal 峰值取全批任务期间的最大值，包含运行中增长的缓存和分配。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/specs/model-specs.md">模型规格</a></p>
 </section><section class="report-section" aria-labelledby="2-画面对照"><h2 id="2-画面对照">2. 画面对照</h2>
-<p>每组左侧为 Qwen4，右侧为 Flash Next。网页通过 Thorium 重新打开并截图。Blender 打开两份交付场景，并使用各自的生成脚本重渲染三个原有机位。Unity 画面来自两个 macOS 成品的第一关及标题页。并排图按比例缩放，每组附有两张原始 PNG。</p>
+<p>每组左侧为 Qwen4，右侧为 Flash Next。网页通过 Thorium 重新打开并截图。Blender 打开两份原始场景并重渲 8 组室内视角。Unity 画面来自两个 macOS 成品的第一关及标题页。并排图按比例缩放，每组附有两张原始 PNG。</p>
 <nav class="jump-links" aria-label="按项目查看截图"><a href="#03-cron-工作台">03 Cron 工作台</a><a href="#03-jsonyaml-diff">03 JSON/YAML Diff</a><a href="#03-regex-railroad">03 Regex Railroad</a><a href="#04-地铁出行网站">04 地铁出行网站</a><a href="#05-雨夜电车动画">05 雨夜电车动画</a><a href="#06-天文图书馆">06 天文图书馆</a><a href="#07-峡谷驾驶游戏">07 峡谷驾驶游戏</a><a href="#08-blender-室内场景">08 Blender 室内场景</a><a href="#09-unity-弹珠游戏">09 Unity 弹珠游戏</a></nav><h3 id="03-cron-工作台">03 Cron 工作台</h3>
 <figure class="comparison">
   <figcaption>
@@ -226,7 +226,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/mobile.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/mobile.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/03-spa-tools/app-1-cron-workbench/mobile.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/03-spa-tools/app-1-cron-workbench/mobile.jpg" alt="03 Cron 工作台 390 px 移动视口，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="816" height="898" style="--asset-width: 816px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-1-cron-workbench/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-1-cron-workbench/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="03-jsonyaml-diff">03 JSON/YAML Diff</h3>
 <figure class="comparison">
   <figcaption>
@@ -252,7 +252,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/mobile.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/mobile.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/03-spa-tools/app-2-json-schema-diff/mobile.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/03-spa-tools/app-2-json-schema-diff/mobile.jpg" alt="03 JSON/YAML Diff 390 px 移动视口，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="816" height="898" style="--asset-width: 816px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-2-json-schema-diff/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-2-json-schema-diff/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="03-regex-railroad">03 Regex Railroad</h3>
 <figure class="comparison">
   <figcaption>
@@ -278,7 +278,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/mobile.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/mobile.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/03-spa-tools/app-3-regex-railroad/mobile.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/03-spa-tools/app-3-regex-railroad/mobile.jpg" alt="03 Regex Railroad 390 px 移动视口，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="816" height="898" style="--asset-width: 816px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/03-spa-tools/app-3-regex-railroad/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/03-spa-tools/app-3-regex-railroad/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="04-地铁出行网站">04 地铁出行网站</h3>
 <figure class="comparison">
   <figcaption>
@@ -358,7 +358,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/04-complex-web-orchestrated/planner-after-incident.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/planner-after-incident.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/04-complex-web-orchestrated/planner-after-incident.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/04-complex-web-orchestrated/planner-after-incident.jpg" alt="04 地铁出行网站 旅程规划 · 事件加入后，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="554" style="--asset-width: 1636px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/04-complex-web-orchestrated/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/04-complex-web-orchestrated/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/04-complex-web-orchestrated/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="05-雨夜电车动画">05 雨夜电车动画</h3>
 <figure class="comparison">
   <figcaption>
@@ -384,7 +384,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/05-web-2d-animation/midnight-hud-collapsed.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/05-web-2d-animation/midnight-hud-collapsed.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/05-web-2d-animation/midnight-hud-collapsed.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/05-web-2d-animation/midnight-hud-collapsed.jpg" alt="05 雨夜电车动画 午夜 · 折叠控制面板，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="554" style="--asset-width: 1636px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/05-web-2d-animation/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/05-web-2d-animation/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/05-web-2d-animation/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/05-web-2d-animation/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="06-天文图书馆">06 天文图书馆</h3>
 <figure class="comparison">
   <figcaption>
@@ -428,7 +428,7 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/06-web-3d-scene/solar-lighting.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/06-web-3d-scene/solar-lighting.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/06-web-3d-scene/solar-lighting.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/06-web-3d-scene/solar-lighting.jpg" alt="06 天文图书馆 太阳耀斑灯光，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="554" style="--asset-width: 1636px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/06-web-3d-scene/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/06-web-3d-scene/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/06-web-3d-scene/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/06-web-3d-scene/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="07-峡谷驾驶游戏">07 峡谷驾驶游戏</h3>
 <figure class="comparison">
   <figcaption>
@@ -460,27 +460,63 @@ tbody tr:last-child td { border-bottom: none; }
     <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/07-threejs-game/restart.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/07-threejs-game/restart.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
   <a class="comparison-image" href="visual-comparison/pairs/07-threejs-game/restart.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/07-threejs-game/restart.jpg" alt="07 峡谷驾驶游戏 重开，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="554" style="--asset-width: 1636px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/07-threejs-game/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/07-threejs-game/browser-audit.json">Flash Next 截图记录</a></p>
+</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen4-35b-q8/07-threejs-game/browser-audit.json">Qwen4 截图记录</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/visual-comparison/captures/qwen38-flash-next-iq4/07-threejs-game/browser-audit.json">Flash Next 截图记录</a></p>
 <h3 id="08-blender-室内场景">08 Blender 室内场景</h3>
+<p>在 Blender 中按 1920 × 1080 重渲了 8 组室内视角，沿用各自场景的灯光和材质。茶具近景分别对准各自的茶盘，其余 7 组使用相同机位。</p>
 <figure class="comparison">
   <figcaption>
-    <span class="comparison-title"><strong>室内广角</strong></span>
-    <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/08-blender-interior/hero_wide.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/hero_wide.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+    <span class="comparison-title"><strong>西南角广角</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/01-southwest-wide.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/01-southwest-wide.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
-  <a class="comparison-image" href="visual-comparison/pairs/08-blender-interior/hero_wide.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/08-blender-interior/hero_wide.jpg" alt="08 Blender 室内场景 室内广角，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/01-southwest-wide.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/01-southwest-wide.jpg" alt="08 Blender 室内场景 · 西南角广角，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
 </figure><figure class="comparison">
   <figcaption>
-    <span class="comparison-title"><strong>茶桌近景</strong></span>
-    <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/08-blender-interior/tea_closeup.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/tea_closeup.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+    <span class="comparison-title"><strong>从窗边回看沙发</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/02-window-reverse.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/02-window-reverse.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
-  <a class="comparison-image" href="visual-comparison/pairs/08-blender-interior/tea_closeup.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/08-blender-interior/tea_closeup.jpg" alt="08 Blender 室内场景 茶桌近景，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/02-window-reverse.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/02-window-reverse.jpg" alt="08 Blender 室内场景 · 从窗边回看沙发，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
 </figure><figure class="comparison">
   <figcaption>
-    <span class="comparison-title"><strong>顶视剖切</strong></span>
-    <span class="original-links"><a href="visual-comparison/captures/qwen4-35b-q8/08-blender-interior/plan_cutaway.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/plan_cutaway.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+    <span class="comparison-title"><strong>东南角斜看会客区</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/03-southeast-diagonal.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/03-southeast-diagonal.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
   </figcaption>
-  <a class="comparison-image" href="visual-comparison/pairs/08-blender-interior/plan_cutaway.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/08-blender-interior/plan_cutaway.jpg" alt="08 Blender 室内场景 顶视剖切，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="854" style="--asset-width: 1636px" /></a>
-</figure><p><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen4-35b-q8/08-blender-interior/saved-scene.log">Qwen4 场景打开日志</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/visual-comparison/captures/qwen38-flash-next-iq4/08-blender-interior/saved-scene.log">Flash Next 场景打开日志</a></p>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/03-southeast-diagonal.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/03-southeast-diagonal.jpg" alt="08 Blender 室内场景 · 东南角斜看会客区，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><figure class="comparison">
+  <figcaption>
+    <span class="comparison-title"><strong>正看整面书墙</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/04-shelving-front.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/04-shelving-front.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+  </figcaption>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/04-shelving-front.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/04-shelving-front.jpg" alt="08 Blender 室内场景 · 正看整面书墙，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><figure class="comparison">
+  <figcaption>
+    <span class="comparison-title"><strong>沙发视角看向窗户</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/05-sofa-to-window.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/05-sofa-to-window.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+  </figcaption>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/05-sofa-to-window.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/05-sofa-to-window.jpg" alt="08 Blender 室内场景 · 沙发视角看向窗户，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><figure class="comparison">
+  <figcaption>
+    <span class="comparison-title"><strong>茶盘与茶具近景</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/06-tea-closeup.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/06-tea-closeup.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+  </figcaption>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/06-tea-closeup.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/06-tea-closeup.jpg" alt="08 Blender 室内场景 · 茶盘与茶具近景，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><figure class="comparison">
+  <figcaption>
+    <span class="comparison-title"><strong>室内高位俯看家具与地面</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/07-raised-floor-view.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/07-raised-floor-view.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+  </figcaption>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/07-raised-floor-view.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/07-raised-floor-view.jpg" alt="08 Blender 室内场景 · 室内高位俯看家具与地面，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><figure class="comparison">
+  <figcaption>
+    <span class="comparison-title"><strong>低机位仰看吊灯与天花</strong></span>
+    <span class="original-links"><a href="visual-comparison/blender-multi-angle/qwen4-35b-q8/08-pendant-upward.png" target="_blank" rel="noopener">Qwen4 原图</a> · <a href="visual-comparison/blender-multi-angle/qwen38-flash-next-iq4/08-pendant-upward.png" target="_blank" rel="noopener">Flash Next 原图</a></span>
+  </figcaption>
+  <a class="comparison-image" href="visual-comparison/blender-multi-angle/pairs/08-pendant-upward.jpg" target="_blank" rel="noopener"><img src="visual-comparison/blender-multi-angle/pairs/08-pendant-upward.jpg" alt="08 Blender 室内场景 · 低机位仰看吊灯与天花，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="504" style="--asset-width: 1636px" /></a>
+</figure><h4 id="blender-室内场景用户实测-2026-12-06">Blender 室内场景用户实测 · 2026-12-06</h4>
+<p>用户对照了两份场景的室内成片，认为整体格局相近，Qwen4 在这项 Blender 测试中表现更好。</p>
+<ul>
+<li><strong>Qwen4</strong> 的打光效果更好，画面更干净、明亮。</li>
+<li><strong>Flash Next</strong> 的成片过暗，阳光从不合理的角度射入。部分物品摆放不合理，比如画框嵌进了书架，地板纹理也显得奇怪。</li>
+</ul>
 <h3 id="09-unity-弹珠游戏">09 Unity 弹珠游戏</h3>
 <figure class="comparison">
   <figcaption>
@@ -508,7 +544,7 @@ tbody tr:last-child td { border-bottom: none; }
   <a class="comparison-image" href="visual-comparison/pairs/09-unity-game/paused.jpg" target="_blank" rel="noopener"><img src="visual-comparison/pairs/09-unity-game/paused.jpg" alt="09 Unity 弹珠游戏 第一关 · 暂停，左 Qwen4，右 Flash Next" loading="lazy" decoding="async" width="1636" height="556" style="--asset-width: 1636px" /></a>
 </figure></section><section class="report-section" aria-labelledby="3-三方代码评审"><h2 id="3-三方代码评审">3. 三方代码评审</h2>
 <p>每位评审对每份交付按代码质量、逻辑正确性和架构选择分别给出 0–100 分。代码质量关注可读性、错误处理与测试组织。逻辑正确性关注规格、边界条件和算法。架构选择关注职责划分、依赖边界和性能设计。95–100 为出色，85–94 为扎实，70–84 有明显缺口，50–69 有重大问题，50 以下为未完成或严重缺失。</p>
-<p>Claude 与 Antigravity 由 Orca 分别启动，收到同一评分说明，独立查阅源码和已有构建测试证据。Codex 曾参与原基准验收，本次独立按上述维度评分。每份评审记录包含源码路径、行号和评分依据。证据链接需要原仓库的访问权限。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/review/codex.json">Codex</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/review/claude.json">Claude Opus 5.5 medium</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/review/neon.json">Antigravity Neon high</a></p>
+<p>Claude 与 Antigravity 由 Orca 分别启动，收到同一评分说明，独立查阅源码和已有构建测试证据。Codex 曾参与原基准验收，本次独立按上述维度评分。每份评审记录包含源码路径、行号和评分依据。证据链接需要原仓库的访问权限。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/review/codex.json">Codex</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/review/claude.json">Claude Opus 5.5 medium</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/review/neon.json">Antigravity Neon high</a></p>
 <h3 id="按基准任务汇总">按基准任务汇总</h3>
 <p>先对每个维度取三位评审的均值，再等权合并三个维度。02 和 03 先分别等权合并各自的子项目，整体等权合并 8 个有代码的任务。显示分数和差值基于各自未舍入的数值，保留两位小数。</p>
 <div class="table-frame scoring wide" tabindex="0" role="region" aria-label="按基准任务汇总表格"><table>
@@ -651,7 +687,7 @@ tbody tr:last-child td { border-bottom: none; }
 </table>
 </div><h3 id="按项目展开">按项目展开</h3>
 <nav class="jump-links" aria-label="按项目查看评分"><a href="#01-数学">01 数学</a><a href="#02-c1-动态最大子段与反转">02-C1 动态最大子段与反转</a><a href="#02-c2-最小费用最大流">02-C2 最小费用最大流</a><a href="#02-c3-第-k-个不同子串">02-C3 第 k 个不同子串</a><a href="#02-c4-离线动态图连通">02-C4 离线动态图连通</a><a href="#review-03-cron-工作台">03 Cron 工作台</a><a href="#review-03-jsonyaml-diff">03 JSON/YAML Diff</a><a href="#review-03-regex-railroad">03 Regex Railroad</a><a href="#review-04-地铁出行网站">04 地铁出行网站</a><a href="#review-05-雨夜电车动画">05 雨夜电车动画</a><a href="#review-06-天文图书馆">06 天文图书馆</a><a href="#review-07-峡谷驾驶游戏">07 峡谷驾驶游戏</a><a href="#review-08-blender-室内场景">08 Blender 室内场景</a><a href="#review-09-unity-弹珠游戏">09 Unity 弹珠游戏</a></nav><h4 id="01-数学">01 数学</h4>
-<p>两份答卷均为空，三位评审均标记为不适用。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/01-math/answers.md">Qwen4 答卷</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/01-math/answers.md">Flash Next 答卷</a></p>
+<p>两份答卷均为空，三位评审均标记为不适用。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/01-math/answers.md">Qwen4 答卷</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/01-math/answers.md">Flash Next 答卷</a></p>
 <div class="table-frame scoring wide" tabindex="0" role="region" aria-label="01 数学表格"><table>
 <thead>
 <tr>
@@ -1522,7 +1558,7 @@ tbody tr:last-child td { border-bottom: none; }
 </table>
 </div><p>Qwen4 − Flash Next 为 <strong>−8.78</strong> 分，Flash Next 领先。</p>
 </section><section class="report-section" aria-labelledby="4-原基准评分"><h2 id="4-原基准评分">4. 原基准评分</h2>
-<p>每项满分 100。表中分数链接到评分明细，独立测试使用同一套评分规则与交互。墙钟超时的三项保留超时标记，按现有交付物给分。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/eval/RUBRIC.md">评分规则</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/WORKFLOW.md">执行流程</a></p>
+<p>每项满分 100。表中分数链接到评分明细，独立测试使用同一套评分规则与交互。墙钟超时的三项保留超时标记，按现有交付物给分。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/eval/RUBRIC.md">评分规则</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/WORKFLOW.md">执行流程</a></p>
 <div class="table-frame"><table>
 <thead>
 <tr>
@@ -1538,72 +1574,72 @@ tbody tr:last-child td { border-bottom: none; }
 <tr>
 <td>01 数学</td>
 <td><code>pi</code> 无工具</td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/01-math/_eval/grade.json">0</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/01-math/_eval/grade.json">0</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/01-math/_eval/grade.json">0</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/01-math/_eval/grade.json">0</a></td>
 <td style="text-align:right">0</td>
 <td>并列</td>
 </tr>
 <tr>
 <td>02 四语言算法</td>
 <td><code>dsh</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/02-coding/_eval/grade.json">97</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/02-coding/_eval/grade.json">100</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/02-coding/_eval/grade.json">97</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/02-coding/_eval/grade.json">100</a></td>
 <td style="text-align:right">−3</td>
 <td>Flash Next</td>
 </tr>
 <tr>
 <td>03 三个工具 SPA</td>
 <td><code>pi</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/03-spa-tools/_eval/grade.json">91</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/03-spa-tools/_eval/grade.json">94</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/03-spa-tools/_eval/grade.json">91</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/03-spa-tools/_eval/grade.json">94</a></td>
 <td style="text-align:right">−3</td>
 <td>Flash Next</td>
 </tr>
 <tr>
 <td>04 多代理复杂网站</td>
 <td><code>dsh</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/04-complex-web-orchestrated/_eval/grade.json">94</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_eval/grade.json">86</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/04-complex-web-orchestrated/_eval/grade.json">94</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_eval/grade.json">86</a></td>
 <td style="text-align:right">+8</td>
 <td>Qwen4</td>
 </tr>
 <tr>
 <td>05 2D 电车动画</td>
 <td><code>pi</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/05-web-2d-animation/_eval/grade.json">94</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/05-web-2d-animation/_eval/grade.json">89</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/05-web-2d-animation/_eval/grade.json">94</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/05-web-2d-animation/_eval/grade.json">89</a></td>
 <td style="text-align:right">+5</td>
 <td>Qwen4</td>
 </tr>
 <tr>
 <td>06 Three.js 天文场景</td>
 <td><code>dsh</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/06-web-3d-scene/_eval/grade.json">93</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/06-web-3d-scene/_eval/grade.json">87</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/06-web-3d-scene/_eval/grade.json">93</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/06-web-3d-scene/_eval/grade.json">87</a></td>
 <td style="text-align:right">+6</td>
 <td>Qwen4</td>
 </tr>
 <tr>
 <td>07 Three.js 峡谷游戏</td>
 <td><code>pi</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/07-threejs-game/_eval/grade.json">93</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/07-threejs-game/_eval/grade.json">96</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/07-threejs-game/_eval/grade.json">93</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/07-threejs-game/_eval/grade.json">96</a></td>
 <td style="text-align:right">−3</td>
 <td>Flash Next</td>
 </tr>
 <tr>
 <td>08 Blender 室内设计</td>
 <td><code>dsh</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/08-blender-interior/_eval/grade.json">92</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/08-blender-interior/_eval/grade.json">84</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/08-blender-interior/_eval/grade.json">92</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/08-blender-interior/_eval/grade.json">84</a></td>
 <td style="text-align:right">+8</td>
 <td>Qwen4</td>
 </tr>
 <tr>
 <td>09 Unity 弹珠游戏</td>
 <td><code>pi</code></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/09-unity-game/_eval/grade.json">96</a></td>
-<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/09-unity-game/_eval/grade.json">98</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/09-unity-game/_eval/grade.json">96</a></td>
+<td style="text-align:right"><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/09-unity-game/_eval/grade.json">98</a></td>
 <td style="text-align:right">−2</td>
 <td>Flash Next</td>
 </tr>
@@ -1617,9 +1653,9 @@ tbody tr:last-child td { border-bottom: none; }
 </tr>
 </tbody>
 </table>
-</div><p>02 的官方验证器在两边均通过 13 个 oracle 用例。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/02-coding/_eval-coding.json">Qwen4 验证</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/02-coding/_eval-coding.json">Flash Next 验证</a></p>
-<p>04 的委派日志分别记录 11 和 6 个子代理。两批子代理均继承各自主代理的 Splash 模型 ID 与 medium 配置。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/04-complex-web-orchestrated/_eval/orchestration-audit.json">Qwen4 编排审计</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_eval/orchestration-audit.json">Flash Next 编排审计</a></p>
-<p>09 的 EditMode / PlayMode 测试分别为 Qwen4 的 8/8、5/5 和 Flash Next 的 12/12、9/9。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/09-unity-game/_eval/artifact-audit.json">Qwen4 构建和测试</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/09-unity-game/_eval/artifact-audit.json">Flash Next 构建和测试</a></p>
+</div><p>02 的官方验证器在两边均通过 13 个 oracle 用例。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/02-coding/_eval-coding.json">Qwen4 验证</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/02-coding/_eval-coding.json">Flash Next 验证</a></p>
+<p>04 的委派日志分别记录 11 和 6 个子代理。两批子代理均继承各自主代理的 Splash 模型 ID 与 medium 配置。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/04-complex-web-orchestrated/_eval/orchestration-audit.json">Qwen4 编排审计</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_eval/orchestration-audit.json">Flash Next 编排审计</a></p>
+<p>09 的 EditMode / PlayMode 测试分别为 Qwen4 的 8/8、5/5 和 Flash Next 的 12/12、9/9。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/09-unity-game/_eval/artifact-audit.json">Qwen4 构建和测试</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/09-unity-game/_eval/artifact-audit.json">Flash Next 构建和测试</a></p>
 </section><section class="report-section" aria-labelledby="5-性能遥测"><h2 id="5-性能遥测">5. 性能遥测</h2>
 <p>18 次运行均有 CPU、GPU、内存、预填充速率、生成速率和 TTFT 记录。两批各串行运行 9 项，共有 <strong>23,255 条主机样本</strong>、<strong>1,732 条完成请求</strong>。预填充以未缓存输入 token 除以 Splash 的 <code>own prefill</code> 用时。生成速率以总输出 token 除以各请求的推理生成时间之和。TTFT 和生成速率取自 Splash 请求日志，并包含多代理任务的子代理请求。跨任务汇总会受模型生成量、缓存比例和代理并发影响。</p>
 <p>采样器目标间隔为 1.0 秒。实际每题样本间隔中位数为 Qwen4 <strong>1.09 秒</strong>、Flash Next <strong>1.09–1.15 秒</strong>，最长样本间隔分别为 <strong>1.30 秒</strong>和 <strong>1.72 秒</strong>。主机利用率包含同机任务和测试模型自行执行构建、渲染的资源消耗。表中的 Metal 峰值为 Splash 进程报告的高水位，可能延续自前一项。</p>
@@ -2191,7 +2227,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>1,563 / 0 / 32,768</td>
 <td>131</td>
 <td>1.09 / 1.11</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/01-math/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/01-math/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/01-math/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/01-math/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/01-math/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/01-math/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>01</td>
@@ -2200,7 +2236,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>1,551 / 0 / 32,768</td>
 <td>299</td>
 <td>1.09 / 1.29</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/01-math/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/01-math/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/01-math/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/01-math/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/01-math/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/01-math/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>02</td>
@@ -2209,7 +2245,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>8,023,331 / 7,959,616 / 232,925</td>
 <td>1,042</td>
 <td>1.09 / 1.17</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/02-coding/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/02-coding/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/02-coding/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/02-coding/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/02-coding/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/02-coding/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>02</td>
@@ -2218,7 +2254,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>3,677,614 / 3,572,512 / 111,222</td>
 <td>1,892</td>
 <td>1.09 / 1.58</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/02-coding/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/02-coding/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/02-coding/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/02-coding/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/02-coding/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/02-coding/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>03</td>
@@ -2227,7 +2263,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>10,683,445 / 10,621,120 / 136,861</td>
 <td>945</td>
 <td>1.09 / 1.11</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/03-spa-tools/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/03-spa-tools/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/03-spa-tools/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/03-spa-tools/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/03-spa-tools/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/03-spa-tools/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>03</td>
@@ -2236,7 +2272,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>10,317,238 / 10,267,936 / 117,700</td>
 <td>1,190</td>
 <td>1.15 / 1.64</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/03-spa-tools/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>04</td>
@@ -2245,7 +2281,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>13,062,514 / 12,751,008 / 483,505</td>
 <td>1,983</td>
 <td>1.09 / 1.30</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/04-complex-web-orchestrated/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>04</td>
@@ -2254,7 +2290,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>11,577,685 / 11,307,488 / 398,501</td>
 <td>3,191</td>
 <td>1.10 / 1.59</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/04-complex-web-orchestrated/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>05</td>
@@ -2263,7 +2299,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>1,309,062 / 1,290,880 / 54,885</td>
 <td>342</td>
 <td>1.09 / 1.12</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/05-web-2d-animation/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/05-web-2d-animation/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/05-web-2d-animation/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/05-web-2d-animation/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/05-web-2d-animation/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/05-web-2d-animation/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>05</td>
@@ -2272,7 +2308,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>1,029,810 / 985,152 / 44,127</td>
 <td>560</td>
 <td>1.14 / 1.48</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/05-web-2d-animation/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>06</td>
@@ -2281,7 +2317,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>19,632,549 / 19,368,640 / 240,896</td>
 <td>2,288</td>
 <td>1.09 / 1.27</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/06-web-3d-scene/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/06-web-3d-scene/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/06-web-3d-scene/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/06-web-3d-scene/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/06-web-3d-scene/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/06-web-3d-scene/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>06</td>
@@ -2290,7 +2326,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>8,341,236 / 8,139,968 / 140,498</td>
 <td>2,429</td>
 <td>1.09 / 1.72</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/06-web-3d-scene/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>07</td>
@@ -2299,7 +2335,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>3,804,073 / 3,787,936 / 88,332</td>
 <td>547</td>
 <td>1.09 / 1.16</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/07-threejs-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/07-threejs-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/07-threejs-game/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/07-threejs-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/07-threejs-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/07-threejs-game/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>07</td>
@@ -2308,7 +2344,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>16,494,380 / 16,430,272 / 176,987</td>
 <td>1,949</td>
 <td>1.09 / 1.60</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/07-threejs-game/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>08</td>
@@ -2317,7 +2353,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>11,139,963 / 11,053,088 / 144,374</td>
 <td>1,147</td>
 <td>1.09 / 1.26</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/08-blender-interior/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/08-blender-interior/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/08-blender-interior/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/08-blender-interior/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/08-blender-interior/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/08-blender-interior/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>08</td>
@@ -2326,7 +2362,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>7,059,311 / 7,017,536 / 106,008</td>
 <td>1,370</td>
 <td>1.10 / 1.64</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/08-blender-interior/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>09</td>
@@ -2335,7 +2371,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>4,431,772 / 4,393,984 / 76,446</td>
 <td>654</td>
 <td>1.09 / 1.26</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/09-unity-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/09-unity-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen4-35b-q8/09-unity-game/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/09-unity-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/09-unity-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen4-35b-q8/09-unity-game/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 <tr>
 <td>09</td>
@@ -2344,7 +2380,7 @@ tbody tr:last-child td { border-bottom: none; }
 <td>14,016,140 / 13,962,592 / 106,069</td>
 <td>1,296</td>
 <td>1.09 / 1.24</td>
-<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/09-unity-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/09-unity-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs/qwen38-flash-next-iq4/09-unity-game/_meta/perf-timeseries.jsonl">采样</a></td>
+<td><a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/09-unity-game/_meta/perf-summary.json">汇总</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/09-unity-game/_meta/splash-requests.jsonl">请求</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/runs/qwen38-flash-next-iq4/09-unity-game/_meta/perf-timeseries.jsonl">采样</a></td>
 </tr>
 </tbody>
 </table>
@@ -2417,13 +2453,13 @@ tbody tr:last-child td { border-bottom: none; }
 </tr>
 </tbody>
 </table>
-</div><p>原基准每个模型每题运行一次，顺序为 Qwen4 在先。结果适用于表列机器、量化、上下文上限和任务配置。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/tasks/README.md">任务定义</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/runs">原始记录</a></p>
+</div><p>原基准每个模型每题运行一次，顺序为 Qwen4 在先。结果适用于表列机器、量化、上下文上限和任务配置。 <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/tasks/README.md">任务定义</a> · <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/tree/c9c7686ad601ee152b51195a0cddf5956e053a92/runs">原始记录</a></p>
 </section>
   </main>
 </div>
 <footer class="footer">
   <a href="#top">返回页首 ↑</a>
-  <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c2d29eacc91d8eb67cc2c23f3eb928ff6f065722/reports/FINAL_REPORT.md">Markdown 原文</a>
+  <a href="https://github.com/leoli-dev/qwen4-35b-vs-qwen38-flash-next/blob/c9c7686ad601ee152b51195a0cddf5956e053a92/reports/FINAL_REPORT.md">Markdown 原文</a>
 </footer>
 </body>
 </html>
